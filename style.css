@@ -1,0 +1,110 @@
+:root {
+    --bg-page: #f4f7f6;
+    --bg-card: #ffffff;
+    --bg-header: #ffffff;
+    --bg-item: #f8f9fa;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --title-color: #0d6efd;
+    --border-color: #e2e8f0;
+    --input-bg: #ffffff;
+    --input-border: #cbd5e1;
+    --focus-ring: rgba(13, 110, 253, 0.18);
+}
+
+:root[data-theme="dark"],
+[data-theme="dark"] {
+    --bg-page: #070b12;
+    --bg-card: #111827;
+    --bg-header: #162033;
+    --bg-item: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #cbd5e1;
+    --title-color: #60a5fa;
+    --border-color: #334155;
+    --input-bg: #0b1120;
+    --input-border: #475569;
+    --focus-ring: rgba(96, 165, 250, 0.28);
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.app-title {
+    color: var(--title-color);
+}
+
+.app-subtitle,
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.custom-card {
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+    border: 1px solid var(--border-color) !important;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.custom-card-header {
+    background-color: var(--bg-header) !important;
+    color: var(--text-main) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+.card-divider {
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+.form-label,
+.card-title {
+    color: var(--text-main);
+}
+
+.custom-input {
+    background-color: var(--input-bg) !important;
+    color: var(--text-main) !important;
+    border-color: var(--input-border) !important;
+}
+
+.custom-input::placeholder {
+    color: var(--text-muted);
+    opacity: 0.85;
+}
+
+.custom-input:focus {
+    background-color: var(--input-bg) !important;
+    color: var(--text-main) !important;
+    box-shadow: 0 0 0 0.25rem var(--focus-ring) !important;
+    border-color: var(--title-color) !important;
+}
+
+.student-item {
+    border-right: 4px solid #22c55e;
+    background-color: var(--bg-item);
+    color: var(--text-main);
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: background-color 0.2s ease;
+}
+
+[data-theme="dark"] #themeToggleBtn {
+    color: #f8fafc;
+    border-color: #64748b;
+}
+
+[data-theme="dark"] #mercyReportBox .bg-warning.bg-opacity-10 {
+    background-color: rgba(245, 158, 11, 0.14) !important;
+    color: #f8fafc !important;
+    border-color: #d97706 !important;
+}
+
+[data-theme="dark"] #mercyReportBox hr {
+    border-color: #475569;
+    opacity: 1;
+}
